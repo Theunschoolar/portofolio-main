@@ -1,0 +1,5 @@
+- [x] Perbaiki kelas Tailwind 'mt-15' menjadi 'mt-16' di bagian about
+- [x] Hapus duplikasi 'bg' di bagian hero
+- [x] Perbaiki typo 'Profesional' menjadi 'Professional' di bagian tools
+- [x] Perbaiki 'Ul/UX' menjadi 'UI/UX' di teks about (dua kali)
+- [x] Tambahkan ref={aboutRef} pada div about agar IntersectionObserver berfungsi
